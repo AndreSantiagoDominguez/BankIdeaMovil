@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Fondo circular con gradiente -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3D5F90;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#234776;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="lockGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D5E3FF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo círculo -->
+  <circle cx="60" cy="60" r="56" fill="url(#bgGrad)" />
+
+  <!-- Brillo sutil arriba -->
+  <ellipse cx="48" cy="30" rx="28" ry="14" fill="white" fill-opacity="0.08" />
+
+  <!-- Cuerpo del candado (parte inferior) -->
+  <rect x="28" y="58" width="64" height="44" rx="10" fill="url(#lockGrad)" />
+
+  <!-- Arco del candado -->
+  <path
+    d="M38 58 V44 C38 28 82 28 82 44 V58"
+    stroke="url(#lockGrad)"
+    stroke-width="10"
+    stroke-linecap="round"
+    fill="none"
+  />
+
+  <!-- Ojo del candado -->
+  <circle cx="60" cy="77" r="8" fill="#3D5F90" />
+
+  <!-- Hendidura del ojo -->
+  <rect x="57" y="77" width="6" height="10" rx="3" fill="#3D5F90" />
+
+  <!-- Punto brillante en el ojo -->
+  <circle cx="57" cy="74" r="2.5" fill="white" fill-opacity="0.5" />
+</svg>
